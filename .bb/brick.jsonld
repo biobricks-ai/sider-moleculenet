@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "sider-moleculenet",
+  "schema:description": "The SIDER (Side Effect Resource) dataset, as curated in MoleculeNet, contains information on marketed medicines and their recorded adverse drug reactions (ADR). The dataset provides SMILES strings for 1427 drugs and binary labels indicating the presence of side effects grouped into 27 System Organ Classes (SOC) defined by MedDRA (Medical Dictionary for Regulatory Activities). This data is useful for multi-task classification of potential drug side effects. SIDER aggregates information from public documents and package inserts.",
+  "schema:keywords": ["toxicology", "chemistry", "adverse drug reactions", "side effects", "SIDER", "MoleculeNet", "drug safety", "MedDRA"],
+  "dcterms:license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/sider.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

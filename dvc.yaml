@@ -1,0 +1,12 @@
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    outs:
+      - download/sider.csv.gz
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+      - download/sider.csv.gz
+      - stages/02_build.py
+    outs:
+      - brick/sider.parquet

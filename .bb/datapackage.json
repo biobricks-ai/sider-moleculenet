@@ -1,0 +1,238 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [
+    {
+      "url": "brick/sider.parquet",
+      "tableSchema": {
+        "columns": [
+          {
+            "name": "smiles",
+            "titles": "SMILES",
+            "dc:description": "Simplified Molecular Input Line Entry System string representing the chemical structure of the drug.",
+            "datatype": "string",
+            "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018",
+            "required": true
+          },
+          {
+            "name": "hepatobiliary_disorders",
+            "titles": "Hepatobiliary Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Hepatobiliary Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "metabolism_and_nutrition_disorders",
+            "titles": "Metabolism And Nutrition Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Metabolism And Nutrition Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "product_issues",
+            "titles": "Product Issues",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Product Issues. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "eye_disorders",
+            "titles": "Eye Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Eye Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "investigations",
+            "titles": "Investigations",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Investigations. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "musculoskeletal_and_connective_tissue_disorders",
+            "titles": "Musculoskeletal And Connective Tissue Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Musculoskeletal And Connective Tissue Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "gastrointestinal_disorders",
+            "titles": "Gastrointestinal Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Gastrointestinal Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "social_circumstances",
+            "titles": "Social Circumstances",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Social Circumstances. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "immune_system_disorders",
+            "titles": "Immune System Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Immune System Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "reproductive_system_and_breast_disorders",
+            "titles": "Reproductive System And Breast Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Reproductive System And Breast Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "neoplasms_benign_malignant_and_unspecified",
+            "titles": "Neoplasms Benign Malignant And Unspecified",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Neoplasms Benign Malignant And Unspecified. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "general_disorders_and_administration_site_conditions",
+            "titles": "General Disorders And Administration Site Conditions",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: General Disorders And Administration Site Conditions. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "endocrine_disorders",
+            "titles": "Endocrine Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Endocrine Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "surgical_and_medical_procedures",
+            "titles": "Surgical And Medical Procedures",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Surgical And Medical Procedures. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "vascular_disorders",
+            "titles": "Vascular Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Vascular Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "blood_and_lymphatic_system_disorders",
+            "titles": "Blood And Lymphatic System Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Blood And Lymphatic System Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "skin_and_subcutaneous_tissue_disorders",
+            "titles": "Skin And Subcutaneous Tissue Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Skin And Subcutaneous Tissue Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "congenital_familial_and_genetic_disorders",
+            "titles": "Congenital Familial And Genetic Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Congenital Familial And Genetic Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "infections_and_infestations",
+            "titles": "Infections And Infestations",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Infections And Infestations. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "respiratory_thoracic_and_mediastinal_disorders",
+            "titles": "Respiratory Thoracic And Mediastinal Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Respiratory Thoracic And Mediastinal Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "psychiatric_disorders",
+            "titles": "Psychiatric Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Psychiatric Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "renal_and_urinary_disorders",
+            "titles": "Renal And Urinary Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Renal And Urinary Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "pregnancy_puerperium_and_perinatal_conditions",
+            "titles": "Pregnancy Puerperium And Perinatal Conditions",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Pregnancy Puerperium And Perinatal Conditions. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "ear_and_labyrinth_disorders",
+            "titles": "Ear And Labyrinth Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Ear And Labyrinth Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "cardiac_disorders",
+            "titles": "Cardiac Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Cardiac Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "nervous_system_disorders",
+            "titles": "Nervous System Disorders",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Nervous System Disorders. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          },
+          {
+            "name": "injury_poisoning_and_procedural_complications",
+            "titles": "Injury Poisoning And Procedural Complications",
+            "dc:description": "Binary indicator (0/1) for presence of side effects in the System Organ Class: Injury Poisoning And Procedural Complications. 1 indicates side effects reported, 0 indicates none reported.",
+            "datatype": "integer",
+            "propertyUrl": "http://purl.obolibrary.org/obo/NCIT_C19044",
+            "required": false
+          }
+        ],
+        "aboutUrl": "http://biobricks.ai/brick/sider-moleculenet/row/{_row}"
+      }
+    }
+  ],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

@@ -1,0 +1,25 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    outs:
+    - path: download/sider.csv.gz
+      hash: md5
+      md5: 77c0ef421f7cc8ce963c5836c8761fd2
+      size: 34759
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/sider.csv.gz
+      hash: md5
+      md5: 77c0ef421f7cc8ce963c5836c8761fd2
+      size: 34759
+    - path: stages/02_build.py
+      hash: md5
+      md5: ba4b7890473023017c96edc02be36a23
+      size: 763
+    outs:
+    - path: brick/sider.parquet
+      hash: md5
+      md5: 575f71290a36572b4bbc68d1716146c0
+      size: 75938

@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2026-01-29T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/sider.csv.gz",
+    "schema:name": "SIDER (MoleculeNet version)",
+    "dcterms:publisher": "DeepChem / Stanford University",
+    "dcterms:issued": "2018-01-01",
+    "dcterms:license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "schema:citation": "Kuhn, M., Letunic, I., Jensen, L. J., & Bork, P. (2016). The SIDER database of drugs and side effects. Nucleic acids research, 44(D1), D1075-D1079; Wu, Z., Ramsundar, B., Feinberg, E. N., Gomes, J., Geniesse, C., Pappu, A. S., ... & Pande, V. S. (2018). MoleculeNet: a benchmark for molecular machine learning. Chemical science, 9(2), 513-530."
+  },
+  "dcterms:accessRights": "Public for research use",
+  "prov:generatedAtTime": "2026-01-29T00:00:00Z"
+}
