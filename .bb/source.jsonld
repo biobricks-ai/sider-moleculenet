@@ -1,0 +1,61 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/sider-moleculenet",
+  "dcterms:title": "SIDER (MoleculeNet benchmark version)",
+  "dcterms:description": "A BioBricks brick built from the SIDER dataset as packaged in MoleculeNet / DeepChem, containing SMILES strings for ~1,427 drugs and binary labels for 27 MedDRA System Organ Class side-effect categories. The download stage retrieves sider.csv.gz from the DeepChem public S3 bucket (deepchemdata.s3-us-west-1.amazonaws.com) and the build stage cleans column names and writes Parquet. The underlying side-effect data originate from SIDER (EMBL, sideeffects.embl.de), which is released under a Creative Commons Attribution-Share Alike 4.0 license; the MoleculeNet benchmarking code/curation is distributed by DeepChem under the MIT license.",
+  "dcterms:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "dcterms:creator": "Kuhn M, Letunic I, Jensen LJ, Bork P (SIDER); Wu Z. et al. (MoleculeNet)",
+  "dcterms:publisher": "DeepChem / Stanford University (MoleculeNet); European Molecular Biology Laboratory (SIDER)",
+  "dcterms:identifier": "https://moleculenet.org/datasets-1",
+  "dcterms:bibliographicCitation": "Kuhn M, Letunic I, Jensen LJ, Bork P. The SIDER database of drugs and side effects. Nucleic Acids Res. 2016;44(D1):D1075-9. Wu Z, et al. MoleculeNet: a benchmark for molecular machine learning. Chem Sci. 2018;9(2):513-530.",
+  "biobricks:licenseName": "CC BY-SA 4.0 (SIDER data); MIT (MoleculeNet/DeepChem code)",
+  "biobricks:licenseClass": "share-alike",
+  "biobricks:merckCommercialUse": "conditional",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/sider.csv.gz\"",
+      "confidence": "high"
+    },
+    {
+      "source": "http://sideeffects.embl.de/",
+      "quote": "Except as otherwise noted, this work is licensed under a Creative Commons Attribution-Share Alike 4.0 License.",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/brick.jsonld and .bb/provenance.jsonld (agent-generated, conflicting)",
+      "quote": "\"dcterms:license\": \"http://creativecommons.org/licenses/by-nc-sa/4.0/\"",
+      "confidence": "low"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by the BioBricks licensing-provenance annotation agent (Claude). The brick is the MoleculeNet-curated SIDER dataset (SMILES + 27 SOC side-effect labels) downloaded from the DeepChem S3 bucket. DeepChem/MoleculeNet code and packaging are MIT-licensed, but the side-effect content derives from SIDER (EMBL), whose authoritative site footer states CC BY-SA 4.0; the most restrictive component (share-alike) governs the whole, so classified share-alike / commercial-use conditional. IMPORTANT DISCREPANCY FOR HUMAN REVIEW: the repository's agent-generated metadata assert CC BY-NC-SA 4.0 (NonCommercial), echoing older SIDER 2/3 (BY-NC-SA 3.0) citations; the current SIDER site states BY-SA 4.0. DeepChem publishes the file without an explicit dataset license of its own. Verify the SIDER footer directly; if a NonCommercial term truly applies, downgrade to restricted / prohibited.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/sider.csv.gz",
+      "dcterms:title": "SIDER (MoleculeNet / DeepChem packaged CSV)",
+      "dcterms:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dcterms:publisher": "DeepChem / Stanford University",
+      "dcat:downloadURL": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/sider.csv.gz",
+      "dcat:landingPage": "https://moleculenet.org/datasets-1"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "@id": "http://sideeffects.embl.de/",
+      "dcterms:title": "SIDER - Side Effect Resource (upstream of MoleculeNet SIDER)",
+      "dcterms:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "dcterms:publisher": "European Molecular Biology Laboratory (EMBL)",
+      "dcat:landingPage": "http://sideeffects.embl.de/"
+    }
+  ],
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks licensing-provenance annotation agent (Claude, slice items[1446:1452])",
+    "prov:endedAtTime": {
+      "@type": "xsd:dateTime",
+      "@value": "2026-08-05T00:00:00Z"
+    }
+  }
+}
